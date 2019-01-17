@@ -1,6 +1,6 @@
 # Mapa de discussões
 
-## Substituir [livre] pelos números dos alunos do grupo. 
+## Substituir [livre] pelo número do grupo, regime (dia:N / noite:N), e números dos alunos. Ex: G99-N, 12345, 23456
 
 ### 21-Jan - 2ª-feira
 * 9h-10h: [livre]
