@@ -9,7 +9,7 @@
 ### 22-Jan - 3ª-feira
 * 17h-18h: [livre]
 * 18h-19h: [livre]
-* 19h-20h: G9 - 29481
+* 19h-20h: G9 - 29481, 36925
 * 20h-21h: [livre]
 * 21h-22h: [livre]
 
