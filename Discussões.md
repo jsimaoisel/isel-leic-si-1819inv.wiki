@@ -4,7 +4,7 @@
 
 ### 21-Jan - 2ª-feira
 * 9h-10h: [livre]
-* 10h-11h: [livre]
+* 10h-11h: G19-D, 43568, 43605
 
 ### 22-Jan - 3ª-feira
 * 17h-18h: [livre]
