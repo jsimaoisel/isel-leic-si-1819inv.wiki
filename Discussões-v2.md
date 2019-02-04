@@ -3,7 +3,7 @@
 ## Substituir [livre] pelo número do grupo, regime (dia:N / noite:N), e números dos alunos. Ex: G99-N, 12345, 23456
 
 ### 4-fev - 2ª-feira
-* 11h-11h45: [livre]
+* 11h-11h45: G11-D, 42155
 * 11h45-12h30: [livre]
 * 14h45-15h30: G15-D, 43859, 43873, 43876 
 * 15h30-16h15: [livre]
